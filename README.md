@@ -175,7 +175,7 @@ Si vous voulez, j'intègre ces précisions dans des sections existantes du READM
 ### Option 2 : Installation locale
 1. Clonez le dépôt :
 ```bash
-git clone https://github.com/hadydieye/Depense_tracker
+git clone https://github.com/BoubacarSow99/Gestionnaire_de_depenses.git
 ```
 2. Entrez dans le dossier du projet :
 ```bash
