@@ -169,7 +169,7 @@ Si vous voulez, j'intègre ces précisions dans des sections existantes du READM
 
 ## 🛠️ Installation et démarrage
 ### Option 1 : Via le lien GitHub
-1. Rendez-vous sur https://github.com/hadydieye/Depense_tracker
+1. Rendez-vous sur https://github.com/BoubacarSow99/Gestionnaire_de_depenses
 2. Cliquez sur le bouton Code et téléchargez le dépôt au format ZIP (ou clonez-le).
 
 ### Option 2 : Installation locale
@@ -179,7 +179,7 @@ git clone https://github.com/BoubacarSow99/Gestionnaire_de_depenses.git
 ```
 2. Entrez dans le dossier du projet :
 ```bash
-cd Depense_tracker
+cd Gestionnaire_de_depenses
 ```
 3. Installez les dépendances (vous pouvez utiliser `pnpm`, `npm` ou `yarn`). `pnpm` est recommandé si vous l'avez :
 ```bash
@@ -402,5 +402,5 @@ Les fonctionnalités prioritaires ont été ajoutées :
 
 ## 👥 Équipe de développement
 
-- **Artemis99** - Chef de projet
+- **Artemis99** - Chef de projet et Developpeur
 - **scriptseinsei** - Développeur
