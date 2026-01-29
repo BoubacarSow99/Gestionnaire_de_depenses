@@ -1,0 +1,5 @@
+{
+  "message": "Phone number already exists",
+  "error": "Conflict",
+  "statusCode": 409
+}
